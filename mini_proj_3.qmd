@@ -6,16 +6,16 @@ format:
 editor_options: 
   chunk_output_type: console
 execute:
-  fig-width: 10 
-  fig-height: 6
+  fig-width: 12 
+  fig-height: 10
 ---
 
 ```{r}
-# DATA SET UP
-
 #| include: false
 #| message: false
 #| warning: false
+
+# DATA SET UP
 
 # Initial packages required (we'll be adding more)
 library(tidyverse)
@@ -112,11 +112,11 @@ poverty_edu_data <- poverty |>
 
 
 ```{r}
-# LOAD IN STATE MAP DATA
-
 #| include: false
 #| message: false
 #| warning: false
+
+# LOAD IN STATE MAP DATA
 
 # Get info to draw US states for geom_polygon (connect the lat-long points)
 library(maps)
@@ -147,11 +147,12 @@ states_sf <- states_sf |>
 ```
 
 ```{r}
-# PRE-MERGE
-
 #| include: false
 #| message: false
 #| warning: false
+
+# PRE-MERGE
+
 # Make sure all keys have the same format before joining:
 #   all lower case, no internal or external spaces
 # make a new state variable for merging purposes called "state_new", but keep the original state names (that are title case and spaced) for the map plot in "State"
@@ -174,11 +175,11 @@ states_sf <- states_sf |>
 ```
 
 ```{r}
-# DATA MERGING
-
 #| include: false
 #| message: false
 #| warning: false
+
+# DATA MERGING
 
 # Merge with states_polygon (static)
 
