@@ -11,6 +11,8 @@ execute:
 ---
 
 ```{r}
+# DATA SET UP
+
 #| include: false
 #| message: false
 #| warning: false
@@ -110,6 +112,8 @@ poverty_edu_data <- poverty |>
 
 
 ```{r}
+# LOAD IN STATE MAP DATA
+
 #| include: false
 #| message: false
 #| warning: false
@@ -143,6 +147,8 @@ states_sf <- states_sf |>
 ```
 
 ```{r}
+# PRE-MERGE
+
 #| include: false
 #| message: false
 #| warning: false
@@ -168,10 +174,11 @@ states_sf <- states_sf |>
 ```
 
 ```{r}
+# DATA MERGING
+
 #| include: false
 #| message: false
 #| warning: false
-# Now we can merge data sets together for the static and the interactive plots
 
 # Merge with states_polygon (static)
 
