@@ -9,6 +9,12 @@ execute:
   fig-height: 5
 ---
 
+![](images/rep_album_cover.jpg){fig-align="center" width="200"}
+
+::: {.text-center}
+Reputation Album Cover
+:::
+
 ```{r}
 #| include: FALSE
 #| warning: FALSE
@@ -96,7 +102,7 @@ I chose to focus on the lyrics from Taylor Swift’s *Reputation* album. Before 
 
 As a “swiftie” myself, I chose this album because of the contrasting emotional undertones throughout its songs. Tracks such as "Look What You Made Me Do" and "I Did Something Bad" convey revenge and defiance, while songs such as "Gorgeous" and "King of My Heart" explore romantic feelings. The album also features a range of musical styles, from electronic synth-pop to softer, piano-driven ballads. When I think about this album, what comes to my mind is also the black and white color scheme portrayed in the album cover, which I associate with more negative sentiments compared to her previous colorful albums. These contrasts make *Reputation* an interesting subject for text analysis. In this project, I will investigate how language varies across different types of songs, how sentiment changes throughout the album, and which song is the most diverse in vocabulary.
 
-## Most Frequent Words in Reputation, Exlcuding Stop Words
+## Most Frequent Words in *Reputation* (Exlcuding Stop Words)
 
 > Out of curiousity, I wanted to see what the most frequent words in *Reputation*, excluding stop words. This can give us a general idea of common themes in the album. 
 
@@ -140,9 +146,9 @@ rep_word |>
 
 ```
 
-> From these to figures above, we can see that the top three words are "made", "call", and "yeah". Along with "made" and "call", just from looking at these words I can recognize a handful in the top 20 that are simulataneously words within the track titles. Maybe it is worth looking at words that are not within the track titles or the choruses of the song (where track names typically appear).
+> From these two figures above, we can see that the top three words are "made", "call", and "yeah". Along with "made" and "call", just from looking at these words I can recognize a handful in the top 20 that are simulataneously words within the track titles. Maybe it is worth looking at words that are not within the track titles or the choruses of the song (where track names typically appear).
 
-## Most Frequent Words in Verses of Reputation, Exlcuding Stop Words
+## Most Frequent Words in Verses of *Reputation* (Exlcuding Stop Words)
 
 ```{r}
 #| echo: false
@@ -199,7 +205,7 @@ rep_data |>
 > The sentiment analysis shows that Reputation is not consistently negative, despite its darker public image and themes of revenge and betrayal. “Delicate” has the highest positive net sentiment, while “So It Goes…” has the most negative, suggesting that the album’s emotional tone varies across songs. Several songs also have positive net sentiment, demonstrating that the album balances darker themes with love and vulnerability. However, sentiment alone does not capture the complexity of a song’s lyrics, which leads me to question which song in *Reputation* is the most lyrically diverse.
 
 
-## Which Song in Reputation Has The Most Diversity in Vocabulary?
+## Which Song in *Reputation* Has The Most Diversity in Vocabulary?
 
 > To measure diversity in vocabulary, I will create a new variable, called vocabulary diversity, dividing the number of unique words in a song by all of the total words in a song. Songs with a higher proportion of unique words will have higher vocabulary diversity.
 
@@ -238,13 +244,13 @@ rep_data |>
 
 > We can also see that Track 6, "Look What You Made Me Do", is the least lyrically complex out of all the songs, with the lowest proportion of unique vocabulary and, therefore, highest word repetition rate of 0.804.
 
-> The vocabulary analysis reveals that lyrical diversity varies across *Reputation*. “This Is Why We Can’t Have Nice Things” has the highest vocabulary diversity, while “Look What You Made Me Do” has the lowest and relies more heavily on repeated words. These differences suggest that Swift uses different approaches to songwriting throughout the album, ranging from varied vocabulary to repetition for emphasis and effect. Combined with the sentiment analysis and word frequency results, these findings demonstrate that Reputation contains a mix of emotional themes and lyrical patterns, rather than maintaining one consistent tone or writing style. Although vocabulary diversity provides insight into word choice and repetition, it does not *fully* measure lyrical complexity, which can also involve imagery, figurative language, and storytelling.
+> The vocabulary analysis reveals that lyrical diversity varies across *Reputation*. “This Is Why We Can’t Have Nice Things” has the highest vocabulary diversity, while “Look What You Made Me Do” has the lowest and relies more heavily on repeated words. These differences suggest that Swift uses different approaches to songwriting throughout the album, ranging from varied vocabulary to repetition for emphasis and effect. Combined with the sentiment analysis and word frequency results, these findings demonstrate that *Reputation* contains a mix of emotional themes and lyrical patterns, rather than maintaining one consistent tone or writing style. Although vocabulary diversity provides insight into word choice and repetition, it does not *fully* measure lyrical complexity, which can also involve imagery, figurative language, and storytelling.
 
 ## Conclusion
 
-> Taylor Swift’s *Reputation* demonstrates the contrast in emotional themes and songwriting styles that I initially expected to find throughout the album. The word frequency analysis revealed that “love” appears frequently in the verses, suggesting that romantic themes remain important alongside the album’s darker themes. The sentiment analysis further supported this contrast, with “Delicate” having the highest positive net sentiment and “So It Goes…” having the most negative. Finally, the vocabulary analysis showed that lyrical diversity varies across the album, with “This Is Why We Can’t Have Nice Things” having the highest vocabulary diversity and “Look What You Made Me Do” relying more heavily on repetition.
+Taylor Swift’s *Reputation* demonstrates the contrast in emotional themes and songwriting styles that I initially expected to find throughout the album. The word frequency analysis revealed that “love” appears frequently in the verses, suggesting that romantic themes remain important alongside the album’s darker themes. The sentiment analysis further supported this contrast, with “Delicate” having the highest positive net sentiment and “So It Goes…” having the most negative. Finally, the vocabulary analysis showed that lyrical diversity varies across the album, with “This Is Why We Can’t Have Nice Things” having the highest vocabulary diversity and “Look What You Made Me Do” relying more heavily on repetition.
 
-> A limitation of this project are that there were some compound words such as "he-saids" and "she-saids" that Swift uses, which I left within this analysis. Even though the words are compounded, their meaning is different than if they were individual words so I decided to keep them as they were. Another limitation is that some positive and negative words are preceded by negations, which if I were to continue this analysis, I would dive deeper into sentiments taking that into account.  
+A limitation of this project are that there were some compound words such as "he-saids" and "she-saids" that Swift uses, which I left within this analysis. Even though the words are compounded, their meaning is different than if they were individual words so I decided to keep them as they were. Another limitation is that some positive and negative words are preceded by negations, which if I were to continue this analysis, I would dive deeper into sentiments taking that into account.  
 
 ## References
 

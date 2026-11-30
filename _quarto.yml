@@ -8,9 +8,10 @@ website:
     left:
       - href: index.qmd
         text: Home
-      - about.qmd
+      - href: mini_proj_3.qmd
+        text: Maps Project
       - href: mini_proj_1_web.qmd
-        text: Mini-Project 1
+        text: Text Analysis Project
 
 format:
   html:

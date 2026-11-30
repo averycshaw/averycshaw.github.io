@@ -7,13 +7,16 @@ about:
   image-shape: round
   image-width: 20em
   links:
-    - text: LinkedIn
+    - icon: linkedin
+      text: LinkedIn
       href: https://www.linkedin.com/in/avery-shaw-5a735b206/
       target: _blank
-    - text: GitHub
+    - icon: github
+      text: GitHub
       href: https://github.com/averycshaw
       target: _blank 
-    - text: Email
+    - icon: envelope
+      text: Email
       href: mailto:averycshaw@gmail.com
 ---
 

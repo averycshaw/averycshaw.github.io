@@ -266,12 +266,12 @@ ul.task-list li input[type="checkbox"] {
 <span class="menu-text">Home</span></a>
   </li>  
   <li class="nav-item">
-    <a class="nav-link" href="./about.html"> 
-<span class="menu-text">About</span></a>
+    <a class="nav-link" href="./mini_proj_3.html"> 
+<span class="menu-text">Maps Project</span></a>
   </li>  
   <li class="nav-item">
     <a class="nav-link active" href="./mini_proj_1_web.html" aria-current="page"> 
-<span class="menu-text">Mini-Project 1</span></a>
+<span class="menu-text">Text Analysis Project</span></a>
   </li>  
 </ul>
           </div> <!-- /navcollapse -->
@@ -291,10 +291,10 @@ ul.task-list li input[type="checkbox"] {
    
   <ul>
   <li><a href="#introduction" id="toc-introduction" class="nav-link active" data-scroll-target="#introduction">Introduction</a></li>
-  <li><a href="#most-frequent-words-in-reputation-exlcuding-stop-words" id="toc-most-frequent-words-in-reputation-exlcuding-stop-words" class="nav-link" data-scroll-target="#most-frequent-words-in-reputation-exlcuding-stop-words">Most Frequent Words in Reputation, Exlcuding Stop Words</a></li>
-  <li><a href="#most-frequent-words-in-verses-of-reputation-exlcuding-stop-words" id="toc-most-frequent-words-in-verses-of-reputation-exlcuding-stop-words" class="nav-link" data-scroll-target="#most-frequent-words-in-verses-of-reputation-exlcuding-stop-words">Most Frequent Words in Verses of Reputation, Exlcuding Stop Words</a></li>
+  <li><a href="#most-frequent-words-in-reputation-exlcuding-stop-words" id="toc-most-frequent-words-in-reputation-exlcuding-stop-words" class="nav-link" data-scroll-target="#most-frequent-words-in-reputation-exlcuding-stop-words">Most Frequent Words in <em>Reputation</em> (Exlcuding Stop Words)</a></li>
+  <li><a href="#most-frequent-words-in-verses-of-reputation-exlcuding-stop-words" id="toc-most-frequent-words-in-verses-of-reputation-exlcuding-stop-words" class="nav-link" data-scroll-target="#most-frequent-words-in-verses-of-reputation-exlcuding-stop-words">Most Frequent Words in Verses of <em>Reputation</em> (Exlcuding Stop Words)</a></li>
   <li><a href="#sentiment-trajectory-over-the-course-of-reputation" id="toc-sentiment-trajectory-over-the-course-of-reputation" class="nav-link" data-scroll-target="#sentiment-trajectory-over-the-course-of-reputation">Sentiment Trajectory (over the course of <em>Reputation</em>)</a></li>
-  <li><a href="#which-song-in-reputation-has-the-most-diversity-in-vocabulary" id="toc-which-song-in-reputation-has-the-most-diversity-in-vocabulary" class="nav-link" data-scroll-target="#which-song-in-reputation-has-the-most-diversity-in-vocabulary">Which Song in Reputation Has The Most Diversity in Vocabulary?</a></li>
+  <li><a href="#which-song-in-reputation-has-the-most-diversity-in-vocabulary" id="toc-which-song-in-reputation-has-the-most-diversity-in-vocabulary" class="nav-link" data-scroll-target="#which-song-in-reputation-has-the-most-diversity-in-vocabulary">Which Song in <em>Reputation</em> Has The Most Diversity in Vocabulary?</a></li>
   <li><a href="#conclusion" id="toc-conclusion" class="nav-link" data-scroll-target="#conclusion">Conclusion</a></li>
   <li><a href="#references" id="toc-references" class="nav-link" data-scroll-target="#references">References</a></li>
   </ul>
@@ -324,6 +324,14 @@ ul.task-list li input[type="checkbox"] {
 </header>
 
 
+<div class="quarto-figure quarto-figure-center">
+<figure class="figure">
+<p><img src="images/rep_album_cover.jpg" class="img-fluid quarto-figure quarto-figure-center figure-img" width="200"></p>
+</figure>
+</div>
+<div class="text-center">
+<p>Reputation Album Cover</p>
+</div>
 <section id="introduction" class="level2">
 <h2 class="anchored" data-anchor-id="introduction">Introduction</h2>
 <p>For this project, I am using the <a href="https://github.com/sagesolar/Corpus-of-Taylor-Swift">Corpus of Taylor Swift Lyrics</a>, a dataset on GitHub containing lyrics from Taylor Swift’s studio albums and selected non-album songs. The dataset organizes lyrics by album, track, lyric line, and song structure, allowing individual words to be analyzed within their larger context.</p>
@@ -331,7 +339,7 @@ ul.task-list li input[type="checkbox"] {
 <p>As a “swiftie” myself, I chose this album because of the contrasting emotional undertones throughout its songs. Tracks such as “Look What You Made Me Do” and “I Did Something Bad” convey revenge and defiance, while songs such as “Gorgeous” and “King of My Heart” explore romantic feelings. The album also features a range of musical styles, from electronic synth-pop to softer, piano-driven ballads. When I think about this album, what comes to my mind is also the black and white color scheme portrayed in the album cover, which I associate with more negative sentiments compared to her previous colorful albums. These contrasts make <em>Reputation</em> an interesting subject for text analysis. In this project, I will investigate how language varies across different types of songs, how sentiment changes throughout the album, and which song is the most diverse in vocabulary.</p>
 </section>
 <section id="most-frequent-words-in-reputation-exlcuding-stop-words" class="level2">
-<h2 class="anchored" data-anchor-id="most-frequent-words-in-reputation-exlcuding-stop-words">Most Frequent Words in Reputation, Exlcuding Stop Words</h2>
+<h2 class="anchored" data-anchor-id="most-frequent-words-in-reputation-exlcuding-stop-words">Most Frequent Words in <em>Reputation</em> (Exlcuding Stop Words)</h2>
 <blockquote class="blockquote">
 <p>Out of curiousity, I wanted to see what the most frequent words in <em>Reputation</em>, excluding stop words. This can give us a general idea of common themes in the album.</p>
 </blockquote>
@@ -354,11 +362,11 @@ ul.task-list li input[type="checkbox"] {
 </div>
 </div>
 <blockquote class="blockquote">
-<p>From these to figures above, we can see that the top three words are “made”, “call”, and “yeah”. Along with “made” and “call”, just from looking at these words I can recognize a handful in the top 20 that are simulataneously words within the track titles. Maybe it is worth looking at words that are not within the track titles or the choruses of the song (where track names typically appear).</p>
+<p>From these two figures above, we can see that the top three words are “made”, “call”, and “yeah”. Along with “made” and “call”, just from looking at these words I can recognize a handful in the top 20 that are simulataneously words within the track titles. Maybe it is worth looking at words that are not within the track titles or the choruses of the song (where track names typically appear).</p>
 </blockquote>
 </section>
 <section id="most-frequent-words-in-verses-of-reputation-exlcuding-stop-words" class="level2">
-<h2 class="anchored" data-anchor-id="most-frequent-words-in-verses-of-reputation-exlcuding-stop-words">Most Frequent Words in Verses of Reputation, Exlcuding Stop Words</h2>
+<h2 class="anchored" data-anchor-id="most-frequent-words-in-verses-of-reputation-exlcuding-stop-words">Most Frequent Words in Verses of <em>Reputation</em> (Exlcuding Stop Words)</h2>
 <div class="cell">
 <div class="cell-output-display">
 <div class="quarto-figure quarto-figure-center">
@@ -390,7 +398,7 @@ ul.task-list li input[type="checkbox"] {
 </blockquote>
 </section>
 <section id="which-song-in-reputation-has-the-most-diversity-in-vocabulary" class="level2">
-<h2 class="anchored" data-anchor-id="which-song-in-reputation-has-the-most-diversity-in-vocabulary">Which Song in Reputation Has The Most Diversity in Vocabulary?</h2>
+<h2 class="anchored" data-anchor-id="which-song-in-reputation-has-the-most-diversity-in-vocabulary">Which Song in <em>Reputation</em> Has The Most Diversity in Vocabulary?</h2>
 <blockquote class="blockquote">
 <p>To measure diversity in vocabulary, I will create a new variable, called vocabulary diversity, dividing the number of unique words in a song by all of the total words in a song. Songs with a higher proportion of unique words will have higher vocabulary diversity.</p>
 </blockquote>
@@ -435,17 +443,13 @@ ul.task-list li input[type="checkbox"] {
 <p>We can also see that Track 6, “Look What You Made Me Do”, is the least lyrically complex out of all the songs, with the lowest proportion of unique vocabulary and, therefore, highest word repetition rate of 0.804.</p>
 </blockquote>
 <blockquote class="blockquote">
-<p>The vocabulary analysis reveals that lyrical diversity varies across <em>Reputation</em>. “This Is Why We Can’t Have Nice Things” has the highest vocabulary diversity, while “Look What You Made Me Do” has the lowest and relies more heavily on repeated words. These differences suggest that Swift uses different approaches to songwriting throughout the album, ranging from varied vocabulary to repetition for emphasis and effect. Combined with the sentiment analysis and word frequency results, these findings demonstrate that Reputation contains a mix of emotional themes and lyrical patterns, rather than maintaining one consistent tone or writing style. Although vocabulary diversity provides insight into word choice and repetition, it does not <em>fully</em> measure lyrical complexity, which can also involve imagery, figurative language, and storytelling.</p>
+<p>The vocabulary analysis reveals that lyrical diversity varies across <em>Reputation</em>. “This Is Why We Can’t Have Nice Things” has the highest vocabulary diversity, while “Look What You Made Me Do” has the lowest and relies more heavily on repeated words. These differences suggest that Swift uses different approaches to songwriting throughout the album, ranging from varied vocabulary to repetition for emphasis and effect. Combined with the sentiment analysis and word frequency results, these findings demonstrate that <em>Reputation</em> contains a mix of emotional themes and lyrical patterns, rather than maintaining one consistent tone or writing style. Although vocabulary diversity provides insight into word choice and repetition, it does not <em>fully</em> measure lyrical complexity, which can also involve imagery, figurative language, and storytelling.</p>
 </blockquote>
 </section>
 <section id="conclusion" class="level2">
 <h2 class="anchored" data-anchor-id="conclusion">Conclusion</h2>
-<blockquote class="blockquote">
 <p>Taylor Swift’s <em>Reputation</em> demonstrates the contrast in emotional themes and songwriting styles that I initially expected to find throughout the album. The word frequency analysis revealed that “love” appears frequently in the verses, suggesting that romantic themes remain important alongside the album’s darker themes. The sentiment analysis further supported this contrast, with “Delicate” having the highest positive net sentiment and “So It Goes…” having the most negative. Finally, the vocabulary analysis showed that lyrical diversity varies across the album, with “This Is Why We Can’t Have Nice Things” having the highest vocabulary diversity and “Look What You Made Me Do” relying more heavily on repetition.</p>
-</blockquote>
-<blockquote class="blockquote">
 <p>A limitation of this project are that there were some compound words such as “he-saids” and “she-saids” that Swift uses, which I left within this analysis. Even though the words are compounded, their meaning is different than if they were individual words so I decided to keep them as they were. Another limitation is that some positive and negative words are preceded by negations, which if I were to continue this analysis, I would dive deeper into sentiments taking that into account.</p>
-</blockquote>
 </section>
 <section id="references" class="level2">
 <h2 class="anchored" data-anchor-id="references">References</h2>
